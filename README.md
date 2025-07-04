@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Auxiliar Estudantil com Inteligência Artificial
 
 Este projeto é um **Assistente Estudantil Inteligente** capaz de interpretar e analisar diversos tipos de conteúdo — texto, PDF e imagens — utilizando técnicas modernas de **IA**, como **LLM (Modelos de Linguagem)**, **YOLOv8**, **CLIP**, e **OCR com Tesseract**.
@@ -163,3 +164,6 @@ http://localhost:5000
    - 📝 Mostrar a **justificativa da escolha**
 
 ---
+=======
+# IA_Auxiliar
+>>>>>>> fe86607be0ec5e388a802a1a1292aed42d3b4b14
