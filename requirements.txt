@@ -1,0 +1,38 @@
+# Web e app principal
+flask
+flask-cors
+
+# Modelos de linguagem
+transformers
+torch
+sentencepiece          # necessário para alguns modelos como T5
+accelerate             # otimização de modelos Hugging Face
+
+# Comunicação com Ollama
+requests               # para chamadas REST à API local do Ollama
+
+# PDF
+PyPDF2
+pdfminer.six
+
+# OCR
+pytesseract
+Pillow
+opencv-python
+
+# YOLOv8 (Ultralytics)
+ultralytics
+
+# Classificação de cenas (CLIP)
+open_clip_torch        # alternativa leve para CLIP
+ftfy                  # correção de texto (usado em CLIP)
+regex                 # necessário para tokenizer
+tqdm                  # barras de progresso (útil em testes)
+
+# Utilitários
+python-dotenv          # se quiser usar variáveis de ambiente
+uuid                   # para nomes únicos (já incluído no Python 3.6+)
+
+
+...
+sentence-transformers==2.2.2
