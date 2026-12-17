@@ -11,8 +11,8 @@ Protótipo web em Python que reúne processamento de textos, PDFs e imagens para
 
 ## Preparação local
 ```bash
-git clone https://github.com/EArtus/IA_Auxiliar.git
-cd IA_Auxiliar
+git clone https://github.com/EArtus/ai-study-assistant.git
+cd ai-study-assistant
 python -m venv .venv
 # Ative o ambiente virtual antes de instalar
 python -m pip install -r requirements.txt
